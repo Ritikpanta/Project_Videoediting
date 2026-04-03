@@ -7,9 +7,26 @@
           "id": "item_001_000",
           "media_ref": "sha256:bd10ccc0ad1b",
           "name": "C5072.MP4",
-          "record_end_frame": 91236,
+          "record_end_frame": 90336,
           "record_start_frame": 90000,
-          "source_end_frame": 1236,
+          "source_end_frame": 336,
+          "source_start_frame": 0,
+          "track_index": 1,
+          "transform": {
+            "Opacity": 100.0,
+            "Pan": 0.0,
+            "Tilt": 0.0,
+            "ZoomX": 1.0,
+            "ZoomY": 1.0
+          }
+        },
+        {
+          "id": "item_001_001",
+          "media_ref": "sha256:7a2d26336234",
+          "name": "C5070.MP4",
+          "record_end_frame": 91764,
+          "record_start_frame": 90336,
+          "source_end_frame": 1428,
           "source_start_frame": 0,
           "track_index": 1,
           "transform": {

@@ -4,9 +4,30 @@
       "index": 1,
       "items": [
         {
-          "end_frame": 91236,
+          "end_frame": 90336,
           "id": "audio_001_000",
           "media_ref": "sha256:bd10ccc0ad1b",
+          "pan": 0.0,
+          "start_frame": 90000,
+          "volume": 0.0
+        },
+        {
+          "end_frame": 91764,
+          "id": "audio_001_001",
+          "media_ref": "sha256:7a2d26336234",
+          "pan": 0.0,
+          "start_frame": 90336,
+          "volume": 0.0
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "items": [
+        {
+          "end_frame": 91564,
+          "id": "audio_002_000",
+          "media_ref": "sha256:2c0afc420261",
           "pan": 0.0,
           "start_frame": 90000,
           "volume": 0.0

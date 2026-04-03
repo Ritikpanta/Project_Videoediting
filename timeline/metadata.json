@@ -8,7 +8,7 @@
   "start_timecode": "01:00:00:00",
   "timeline_name": "Timeline 1",
   "track_count": {
-    "audio": 1,
+    "audio": 2,
     "video": 1
   }
 }
