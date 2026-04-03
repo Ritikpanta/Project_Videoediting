@@ -6,11 +6,80 @@
       "nodes": [
         {
           "index": 1,
+          "label": "CST IN",
+          "lut": "",
+          "tools": [
+            "OFX: Color Space Transform"
+          ]
+        },
+        {
+          "index": 2,
+          "label": "wb",
+          "lut": ""
+        },
+        {
+          "index": 3,
+          "label": "primaries",
+          "lut": ""
+        },
+        {
+          "index": 4,
+          "label": "contrast",
+          "lut": ""
+        },
+        {
+          "index": 5,
+          "label": "MASKING",
+          "lut": ""
+        },
+        {
+          "index": 6,
+          "label": "HDR",
+          "lut": ""
+        },
+        {
+          "index": 7,
           "label": "",
           "lut": ""
+        },
+        {
+          "index": 8,
+          "label": "SKIN",
+          "lut": ""
+        },
+        {
+          "index": 9,
+          "label": "",
+          "lut": "",
+          "tools": [
+            "Parallel Mixer"
+          ]
+        },
+        {
+          "index": 10,
+          "label": "EFFECTS",
+          "lut": ""
+        },
+        {
+          "index": 11,
+          "label": "lut",
+          "lut": ""
+        },
+        {
+          "index": 12,
+          "label": "film look creator",
+          "lut": ""
+        },
+        {
+          "index": 13,
+          "label": "CST OUT",
+          "lut": "",
+          "tools": [
+            "OFX: Color Space Transform"
+          ]
         }
       ],
-      "num_nodes": 1,
+      "num_nodes": 13,
       "version_name": "Version 1"
     }
   }
