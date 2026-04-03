@@ -1,3 +1,11 @@
 {
-  "assets": {}
+  "assets": {
+    "sha256:bd10ccc0ad1b": {
+      "codec": "H.264 High L5.1",
+      "duration_frames": 1236,
+      "filename": "C5072.MP4",
+      "original_path": "/Volumes/Ritik's ssd/Chitrakatha/BTS SANO CHARI/C5072.MP4",
+      "resolution": "3840x2160"
+    }
+  }
 }

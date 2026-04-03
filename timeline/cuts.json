@@ -1,3 +1,26 @@
 {
-  "video_tracks": []
+  "video_tracks": [
+    {
+      "index": 1,
+      "items": [
+        {
+          "id": "item_001_000",
+          "media_ref": "sha256:bd10ccc0ad1b",
+          "name": "C5072.MP4",
+          "record_end_frame": 91236,
+          "record_start_frame": 90000,
+          "source_end_frame": 1236,
+          "source_start_frame": 0,
+          "track_index": 1,
+          "transform": {
+            "Opacity": 100.0,
+            "Pan": 0.0,
+            "Tilt": 0.0,
+            "ZoomX": 1.0,
+            "ZoomY": 1.0
+          }
+        }
+      ]
+    }
+  ]
 }
