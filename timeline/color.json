@@ -20,12 +20,18 @@
         {
           "index": 3,
           "label": "primaries",
-          "lut": ""
+          "lut": "",
+          "tools": [
+            "HDR"
+          ]
         },
         {
           "index": 4,
           "label": "contrast",
-          "lut": ""
+          "lut": "",
+          "tools": [
+            "Custom Curves"
+          ]
         },
         {
           "index": 5,
